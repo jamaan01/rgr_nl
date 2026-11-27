@@ -1,0 +1,23 @@
+{
+    "c": 3,
+    "m": 1.5,
+    "scaled": true,
+    "seed": 42,
+    "error": 1e-05,
+    "max_iter": 300,
+    "iterations": 26,
+    "converged": true,
+    "objective": 130.23531920283835,
+    "ARI": 0.6201351808870379,
+    "mean_max_membership": 0.926038403631145,
+    "min_max_membership": 0.5206639659700829,
+    "uncertain_object": 59,
+    "membership_sum_error": 2.220446049250313e-16,
+    "folder": "C:\\it\\ргр_нл\\results\\basic\\c3_m1.5_scaled1_seed42_eps1e-05_iter300",
+    "versions": {
+        "Python": "3.14.5",
+        "NumPy": "2.5.5",
+        "Matplotlib": "3.11.2",
+        "scikit-learn": "1.9.1"
+    }
+}
